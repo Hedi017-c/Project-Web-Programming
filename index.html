@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="quiz-box">
+
+<!-- START SCREEN -->
+<div class="screen start-screen active">
+    <h1>🎯 Online Quiz</h1>
+    <p>Test your web programming knowledge</p>
+    <p>• Progress auto-saves</p>
+    <p>• You can end or restart anytime</p>
+    <button class="start-btn">Start Quiz</button>
+</div>
+
+<!-- QUIZ SCREEN -->
+<div class="screen quiz-screen">
+    <h2>Quiz</h2>
+
+    <div class="header">
+        <span id="counter"></span>
+        <span id="score">Score: 0</span>
+    </div>
+
+    <div class="progress">
+        <div class="progress-bar"></div>
+    </div>
+
+    <p class="question"></p>
+
+    <button class="option"></button>
+    <button class="option"></button>
+    <button class="option"></button>
+    <button class="option"></button>
+
+    <button class="next-btn">Next</button>
+    <button class="end-btn">End Quiz</button>
+    <button class="restart-game-btn">Restart Game</button>
+</div>
+
+<!-- RESULT SCREEN -->
+<div class="screen result">
+    <h2>🎉 Quiz Finished</h2>
+    <p id="finalScore"></p><br>
+    <button class="restart-btn">Restart Quiz</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
